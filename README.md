@@ -7,7 +7,11 @@
 #
 
 Me chamo Jaffrey, tenho 15 anos. Atualmente curso Cybersegurity e Analise de sistemas. Sou apaixonado por tecnologia, curioso sobre Hardware.
- 
+
+#
+
+<img width="250" height="250" alt="adorable-frieren-deep-sigh-omhhe731hp1sd5yz" src="https://github.com/user-attachments/assets/9fbb9ba0-ccbc-4e69-91a6-9fc77d0487c6" />
+
 #
 
 <img align="right" alt="" height="190px" src="./src/edgerunners.gif">
