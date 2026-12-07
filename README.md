@@ -6,7 +6,7 @@
 
 #
 
-Me chamo Jaffrey, tenho 15 anos. Atualmente curso Cybersegurity. Sou apaixonado por tecnologia, curioso sobre Hardware.
+Me chamo Jaffrey, tenho 15 anos. Atualmente curso Cybersegurity e Analise de sistemas. Sou apaixonado por tecnologia, curioso sobre Hardware.
  
 #
 
