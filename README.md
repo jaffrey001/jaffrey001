@@ -16,7 +16,6 @@ meu canal no YouTube "[PauloDev](https://www.youtube.com/@paulopontodev)".
 <h3 align="left">Connect with me!</h3>
 
 [![E-mail](https://img.shields.io/badge/-Email-000?style=for-the-badge&logo=microsoft-outlook&logoColor=FF00F6&color:FFF)](mailto:jaffreysouzafr@gmail.com)
-[![Instagram] (https://img.shields.io/badge/-Instagram-000?style=for-the-badge& logo-instagram&logoColor=F1F1F1&color:FFF)](https://ww.instagram.com/paulopontodev/)
 
 
 <h3 align="left">My Stack ~</h3>
