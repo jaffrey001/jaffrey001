@@ -10,11 +10,9 @@ Me chamo Jaffrey, tenho 15 anos. Atualmente curso Cybersegurity e Analise de sis
 
 #
 
-<img width="250" height="250" alt="adorable-frieren-deep-sigh-omhhe731hp1sd5yz" src="https://github.com/user-attachments/assets/9fbb9ba0-ccbc-4e69-91a6-9fc77d0487c6" />
+<img width="318" height="480" alt="giphy" src="https://github.com/user-attachments/assets/a33a1e26-4f0c-46bb-b5ae-9616c3a68cea" />
 
 #
-
-<img align="right" alt="" height="190px" src="./src/edgerunners.gif">
 
 <h3 align="left">Connect with me!</h3>
 
